@@ -29,9 +29,7 @@ export function useNextIntent(options: IntentOptions = {}): void {
     const url = new URL(href, window.location.origin).href;
     router.prefetch(url, {
       ...context,
-      kind: 'full' as NonNullable<
-        Parameters<typeof router.prefetch>[1]
-      >['kind'],
+      kind: 'full',
     });
   }, options);
 }
